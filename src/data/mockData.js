@@ -5,11 +5,11 @@ export const propertyData = {
   },
   owner: {
     name: {
-      en: "Property Owner",
-      hi: "भवन के मालिक"
+      en: import.meta.env.VITE_OWNER_NAME_EN || "Property Owner",
+      hi: import.meta.env.VITE_OWNER_NAME_HI || "भवन के मालिक"
     },
-    phone: "+91 XXXXX XXXXX",
-    phoneDial: "+910000000000",
+    phone: import.meta.env.VITE_OWNER_PHONE || "+91 XXXXX XXXXX",
+    phoneDial: import.meta.env.VITE_OWNER_PHONE_DIAL || "+910000000000",
     whatsapp: "",
     email: "inquiry@rekhabhavan.com",
     address: {
